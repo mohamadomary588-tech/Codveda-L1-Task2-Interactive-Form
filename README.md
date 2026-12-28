@@ -11,22 +11,6 @@ A vanilla HTML, CSS, and JavaScript registration form built for the Codveda Tech
 - Switches to an inline confirmation summary on valid submission (excluding the password) with a reset action.
 - Responsive mobile-first layout with keyboard focus states and reduced-motion support.
 
-## Project Structure
-
-```text
-Interactive Form/
-├── .vscode/
-│   └── settings.json       # Workspace editor settings (custom spell-check dictionary)
-├── js/
-│   ├── validators.js       # Pure validation rules and password strength evaluator
-│   └── app.js              # DOM references, touched state, events, and view switching
-├── style/
-│   └── formstyling.css     # Theme tokens, responsive layout, focus and validation states
-├── .gitignore
-├── index.html              # Semantic form markup, ARIA attributes, and confirmation panel
-└── README.md
-```
-
 ## Validation Rules
 
 | Field | Rules |
